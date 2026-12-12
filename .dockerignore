@@ -40,3 +40,15 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+.venv/
+.env
+.env.*
+**/.env*
+**/client_secret*.json
+**/store_creds/
+**/credentials/
+tmp/
+.beads/
+.claude/
+*.log
+!README.md
